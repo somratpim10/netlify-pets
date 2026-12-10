@@ -2,7 +2,7 @@ const handler = async () => {
   return {
     statusCode: 200,
     hesders: { "Coontent-Type": "text/plain" },
-    body: "isnoffy".toUpperCase
+    body: "isnoffy".toUpperCase()
   }
 }
 
