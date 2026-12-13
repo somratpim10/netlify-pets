@@ -9,13 +9,13 @@ const handler = async () => {
 
     return {
       statusCode: 200,
-      headers: { "Content-Type": "application/json" },
+      headers: { "Content-Type": "application/json", "Access-Control-Allow-Origin": "*" },
       body: JSON.stringify(pets)
     }
   } catch (err) {
     return {
       statusCode: 500,
-      headers: { "Content-Type": "application/json", "Accaess-Control-Allow-Origin": "*" },
+      headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ error: err.message })
     }
   } finally {
